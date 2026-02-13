@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reel Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="reel">
+
+  <!-- VIDEO -->
+  <video autoplay muted loop class="reel-video">
+    <source src="your-video.mp4" type="video/mp4">
+  </video>
+
+  <!-- LEFT TEXT -->
+  <div class="reel-info">
+    <h3>@your_username</h3>
+    <p>This is your reel caption 🔥</p>
+  </div>
+
+  <!-- RIGHT ICONS -->
+  <div class="reel-actions">
+    <button>❤️</button>
+    <button>💬</button>
+    <button>📤</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
